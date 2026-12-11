@@ -12,7 +12,7 @@ scipy==1.15.3
 SQLAlchemy==2.0.59
 yellowbrick==1.5
 autots==1.0.5
-prophet==1.5.0
+prophet==1.6.0
 statsmodels==0.15.0
 python-dotenv==1.2.4
 psycopg2-binary==2.9.13
