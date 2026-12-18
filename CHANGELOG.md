@@ -1,3 +1,26 @@
+## [1.0.85](https://github.com/big-unibo/predict/compare/1.0.84...1.0.85) (2026-12-18)
+
+### Dependency updates
+
+* **deps:** update dependency notebook to v7.6.6 ([#376](https://github.com/big-unibo/predict/issues/376)) ([570f7f1](https://github.com/big-unibo/predict/commit/570f7f13232715239bd68fea7dcc5fe3d7cfab4f))
+* **deps:** update dependency prophet to v1.6.0 ([#382](https://github.com/big-unibo/predict/issues/382)) ([d5ca979](https://github.com/big-unibo/predict/commit/d5ca97909206d1b2b06a1f5078c0f85e530b5bcc))
+* **deps:** update dependency scikit-learn-extra to v0.3.1 ([#378](https://github.com/big-unibo/predict/issues/378)) ([39a9d74](https://github.com/big-unibo/predict/commit/39a9d748e5739c02dcc0c11f118354f486503923))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#375](https://github.com/big-unibo/predict/issues/375)) ([29c7701](https://github.com/big-unibo/predict/commit/29c770173341372d5762583e6ccd1d903ba56881))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.162 ([#380](https://github.com/big-unibo/predict/issues/380)) ([7ae74c9](https://github.com/big-unibo/predict/commit/7ae74c9ac00559acb84b936ac90cbfe88dcce1ef))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.163 ([#381](https://github.com/big-unibo/predict/issues/381)) ([6f04e94](https://github.com/big-unibo/predict/commit/6f04e949e2828b0643e486d3b9998fa2fd161b6f))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.167 ([#384](https://github.com/big-unibo/predict/issues/384)) ([becd36e](https://github.com/big-unibo/predict/commit/becd36ea42285066c61ed4261182919417dd34ff))
+* **deps:** update dependency sqlalchemy to v2.0.59 ([#377](https://github.com/big-unibo/predict/issues/377)) ([4ba569a](https://github.com/big-unibo/predict/commit/4ba569a3c4d9fcc5722700768535235f6d8b6926))
+* **deps:** update node.js to 26.14 ([#373](https://github.com/big-unibo/predict/issues/373)) ([5dc5de7](https://github.com/big-unibo/predict/commit/5dc5de74fbf9b9116be6d51d7421bc65997288a8))
+* **deps:** update node.js to 26.15 ([#379](https://github.com/big-unibo/predict/issues/379)) ([28b4a0b](https://github.com/big-unibo/predict/commit/28b4a0b0cb6dd467af2b1bc65cad76814cd0dd3f))
+
+### Bug Fixes
+
+* **deps:** update dependency io.github.cdimascio:dotenv-kotlin to v6.6.0 ([#385](https://github.com/big-unibo/predict/issues/385)) ([7543f2b](https://github.com/big-unibo/predict/commit/7543f2bb586d0f2ee35f4ee5dea99851ba8dfe94))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#374](https://github.com/big-unibo/predict/issues/374)) ([74da0f6](https://github.com/big-unibo/predict/commit/74da0f67fa3d5562ee8b6fcf5c2f60b8eee8e4af))
+
 ## [1.0.84](https://github.com/big-unibo/predict/compare/1.0.83...1.0.84) (2026-11-22)
 
 ### Bug Fixes
