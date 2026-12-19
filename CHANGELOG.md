@@ -1,3 +1,9 @@
+## [1.0.86](https://github.com/big-unibo/predict/compare/1.0.85...1.0.86) (2026-12-19)
+
+### Bug Fixes
+
+* **deps:** update jackson monorepo to v2.23.1 ([#386](https://github.com/big-unibo/predict/issues/386)) ([f503cce](https://github.com/big-unibo/predict/commit/f503cce7fdd72bf075be4b646c96b6f5373e7be7))
+
 ## [1.0.85](https://github.com/big-unibo/predict/compare/1.0.84...1.0.85) (2026-12-18)
 
 ### Dependency updates
