@@ -1,3 +1,14 @@
+## [1.0.87](https://github.com/big-unibo/predict/compare/1.0.86...1.0.87) (2026-12-31)
+
+### Dependency updates
+
+* **deps:** update dependency python-dotenv to v1.2.5 ([#389](https://github.com/big-unibo/predict/issues/389)) ([3da9445](https://github.com/big-unibo/predict/commit/3da94450a5a8a8ca9b2ff7b019a289b1e525af3e))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.168 ([#388](https://github.com/big-unibo/predict/issues/388)) ([3727a67](https://github.com/big-unibo/predict/commit/3727a674f97caa3a987a1a1f2798a1451828daea))
+
+### Bug Fixes
+
+* **deps:** update dependency edu.stanford.nlp:stanford-corenlp to v4.6.1 ([#391](https://github.com/big-unibo/predict/issues/391)) ([b5a6881](https://github.com/big-unibo/predict/commit/b5a68812cd1df3956604f170d6defce7203034d8))
+
 ## [1.0.86](https://github.com/big-unibo/predict/compare/1.0.85...1.0.86) (2026-12-19)
 
 ### Bug Fixes
